@@ -20,9 +20,7 @@ A simple, interactive quiz application built with Flutter. This app demonstrates
 ## Demo
 
 You can try the app live on [Appetize.io](https://appetize.io/).<br>
-👉 [**Click here to launch the demo**](https://appetize.io/app/demo-link-placeholder)
-
-<!-- > **Note:** Replace the above link with your actual Appetize.io demo URL. -->
+👉 [**Click here to launch the demo**](https://appetize.io/app/b_cx3avosayedkds6n43nyh3gdje)
 
 ## Getting Started
 
